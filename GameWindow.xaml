@@ -1,0 +1,26 @@
+﻿<Window x:Class="FlappyBirdExtension.GameWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:avalonEdit="http://icsharpcode.net/sharpdevelop/avalonedit"
+        Title="Flappy Bird" Height="490" Width="525">
+    <Canvas Name="Canvas" Focusable="True" KeyDown="KeyIsDown" KeyUp="KeyIsUp" Background="LightBlue">
+
+        <Image Height="145" Width="200" Source="Assets/clouds.png" Canvas.Left="28" Canvas.Top="120" Tag="clouds"/>
+        <Image Height="145" Width="200" Source="Assets/clouds2.png" Canvas.Left="307" Canvas.Top="120" Tag="clouds"/>
+
+
+        <Image Height="390" Width="66" Source="Assets/pipeBottom.png" Tag="pipeset1" Canvas.Left="76" Canvas.Top="270" />
+        <Image Height="390" Width="66" Source="Assets/pipeTop.png" Tag="pipeset1" Canvas.Left="76" Canvas.Top="-236" />
+
+        <Image Height="390" Width="66" Source="Assets/pipeBottom.png" Tag="pipeset2" Canvas.Left="228" Canvas.Top="416" />
+        <Image Height="390" Width="66" Source="Assets/pipeTop.png" Tag="pipeset2" Canvas.Left="228" Canvas.Top="-90" />
+
+        <Image Height="390" Width="66" Source="Assets/pipeBottom.png" Tag="pipeset3" Canvas.Left="426" Canvas.Top="292" />
+        <Image Height="390" Width="66" Source="Assets/pipeTop.png" Tag="pipeset3" Canvas.Left="426" Canvas.Top="-214" />
+
+        <Image Name="flappyBird" Height="36" Width="50" Source="Assets/flappyBird.png" Stretch="Fill" Canvas.Top="190" Canvas.Left="10" />
+
+        <Label Name="txtScore" FontSize="22" FontWeight="Normal" Content="Score: 0" FontFamily="Old English Text MT"/>
+
+    </Canvas>
+</Window>
